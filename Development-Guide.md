@@ -17,6 +17,6 @@ Great! You now have a MultiMC instance that you can quickly test Terra on.
 
 You now can create a world with the world type Terra:HC_TERRA!
 
-# Development Tips
+## Development Tips
 + After editing hc_terra, you can see your changes in-game without restarting by using `/terra reload`. New chunks loaded after running this will use your updated parameters.
 + Keep your MultiMC instance window open to see errors when Terra does not load.
